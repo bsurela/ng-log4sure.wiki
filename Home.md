@@ -24,7 +24,7 @@ This angular module supports basic functions like **logText()**, **logError()**,
 **l4s-track** is a very useful short hand that can be used as an attribute with any element. It takes a javascript event name. It will fire an text/event log in log4sure when the specified event will trigger. It will look for an id first, then for name to log it in log4sure server.
 
 ## Demo
-For demo, codepen link is coming shortly.
+For demo, codepen link: http://codepen.io/bsurela/pen/KdOmvO
 
 
 
