@@ -26,7 +26,7 @@ This angular module supports basic functions like **logText()**, **logError()**,
 ## Demo
 For demo, codepen link: http://codepen.io/bsurela/pen/KdOmvO
 
-* This codepen demo loads log4sure.min.js, loads the ng-log4sure module and uses it in a sample angular view and controller. It demonstrates how to initialize the angular app and how to use **l4s-track** directive and other functions provided by the module *
+* This codepen demo loads log4sure.min.js, loads the ng-log4sure module and uses it in a sample angular view and controller. It demonstrates how to initialize the angular app and how to use **l4s-track** directive and other functions provided by the module 
 
 
 
